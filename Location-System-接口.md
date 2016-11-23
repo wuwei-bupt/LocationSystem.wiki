@@ -31,7 +31,7 @@
             * InputEquipment:设备编号
             
 ** 备注: **
-###删除对象
+####删除对象
 * 接口地址:/management/prisoner_delete
 * 请求方式:post
 * 请求参数:        
