@@ -26,8 +26,8 @@
 
             * InputName:姓名
             * InputNumber:编号
-            * InputMonitor:所在监区
-            * InputGroup:所在组
+            * InputMonitor:所在监区名称
+            * InputGroup:所在组名称
             * InputEquipment:设备编号
             
 ** 备注: **
